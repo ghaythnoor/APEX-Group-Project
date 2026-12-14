@@ -1,0 +1,249 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex Rivera",
+      "email": "alex.rivera@example.com",
+      "password": "ApexDemo123!",
+      "phone": "+1 (415) 890-2341",
+      "tag": "@AlexRivera_FPS",
+      "address": "742 Evergreen Terrace, Seattle, WA",
+      "newsletter": false
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Gaming PCs",
+      "slug": "gaming-pcs",
+      "description": "High-performance desktops for esports, streaming and AAA gaming.",
+      "image": "https://storage-asset.msi.com/global/picture/product/product_1709245691e5c62497eb3c15e7d164b031676d9882.webp"
+    },
+    {
+      "id": 2,
+      "name": "Keyboards",
+      "slug": "keyboards",
+      "description": "Mechanical and analog gaming keyboards.",
+      "image": "https://resource.logitechg.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g515-lightspeed-tkl/gallery/g515-keyboard-white-gallery-1-us.png"
+    },
+    {
+      "id": 3,
+      "name": "Mice",
+      "slug": "mice",
+      "description": "Wireless, lightweight and precision gaming mice.",
+      "image": "/product-images/logitech-gpro-x-superlight-2-white.png"
+    },
+    {
+      "id": 4,
+      "name": "Monitors",
+      "slug": "monitors",
+      "description": "Fast refresh displays for smooth gameplay.",
+      "image": "https://dlcdnwebimgs.asus.com/gain/59F76A27-DF1B-4EB6-A47A-9604D403C261/w717/h525/fwebp"
+    },
+    {
+      "id": 5,
+      "name": "Headsets",
+      "slug": "headsets",
+      "description": "Comfortable audio gear for gaming and streaming.",
+      "image": "https://resource.logitechg.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-2-lightspeed/gallery/gallery-1-pro-x-2-lightspeed-gaming-headset-black.png"
+    },
+    {
+      "id": 6,
+      "name": "Gaming Chairs",
+      "slug": "gaming-chairs",
+      "description": "Ergonomic seating for long sessions.",
+      "image": "/product-images/secretlab-titan-evo-chair.png"
+    },
+    {
+      "id": 7,
+      "name": "Mousepads",
+      "slug": "mousepads",
+      "description": "Premium surfaces for speed and control.",
+      "image": "https://resource.logitechg.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g640/g640-gallery-1-new.png"
+    },
+    {
+      "id": 8,
+      "name": "Accessories",
+      "slug": "accessories",
+      "description": "Microphones and other gaming setup essentials.",
+      "image": "https://resource.logitechg.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/plp-microphones/pdp-yeti-gx-gaming-microphone/2025/gallery/yeti-gx-front-angle-white-gallery-1.png"
+    }
+  ],
+  "products": [
+    {
+      "id": 101,
+      "name": "MSI Aegis RS2 AI 2nd Gaming Desktop",
+      "category": "Gaming PCs",
+      "price": 1799.99,
+      "description": "Intel Core Ultra \u00b7 GeForce RTX graphics",
+      "details": "An upgradeable gaming desktop with RGB cooling and dedicated GeForce RTX graphics. Components vary by configuration.",
+      "image": "https://storage-asset.msi.com/global/picture/product/product_1709245691e5c62497eb3c15e7d164b031676d9882.webp",
+      "source": "https://us.msi.com/Desktop/AEGIS-RS2-AI-2nd"
+    },
+    {
+      "id": 102,
+      "name": "MSI Infinite RS 13th Gaming Desktop",
+      "category": "Gaming PCs",
+      "price": 2499.99,
+      "description": "13th Gen Intel Core \u00b7 360mm liquid cooling",
+      "details": "A high-performance desktop family with 360mm CPU liquid cooling and GeForce RTX graphics. Components vary by configuration.",
+      "image": "https://storage-asset.msi.com/global/picture/product/product_1667931061ef6b32e5c00a50ca85d6e2f7cee5420e.webp",
+      "source": "https://us.msi.com/Desktop/Infinite-RS-13th"
+    },
+    {
+      "id": 103,
+      "name": "MSI Codex R2 AI 2nd Gaming Desktop",
+      "category": "Gaming PCs",
+      "price": 1299.99,
+      "description": "Intel Core Ultra \u00b7 RGB gaming tower",
+      "details": "A prebuilt gaming desktop with upgradable components, RGB lighting and GeForce RTX graphics. Components vary by configuration.",
+      "image": "https://storage-asset.msi.com/global/picture/product/product_174786727598e6d33e5010ff2129554d66e984c4f6.webp",
+      "source": "https://us.msi.com/Desktop/Codex-R2-AI-2nd"
+    },
+    {
+      "id": 104,
+      "name": "ASUS ROG Swift OLED PG27AQDM",
+      "category": "Monitors",
+      "price": 749.99,
+      "description": "27-inch class \u00b7 QHD OLED \u00b7 240Hz",
+      "details": "A 2560 \u00d7 1440 OLED gaming monitor with a 240Hz refresh rate, 0.03ms response time and an adjustable stand.",
+      "image": "https://dlcdnwebimgs.asus.com/gain/59F76A27-DF1B-4EB6-A47A-9604D403C261/w717/h525/fwebp",
+      "source": "https://rog.asus.com/monitors/27-to-31-5-inches/rog-swift-oled-pg27aqdm/"
+    },
+    {
+      "id": 105,
+      "name": "Wooting 60HE+ Rapid Trigger Keyboard",
+      "category": "Keyboards",
+      "price": 179.99,
+      "description": "60% layout \u00b7 Lekker magnetic switches",
+      "details": "A compact analog keyboard with adjustable actuation and Rapid Trigger for precise keyboard input.",
+      "image": "https://wooting.io/_next/image?q=90&url=https%3A%2F%2Fwooting-website.ams3.cdn.digitaloceanspaces.com%2Fproducts%2Fkeyboards%2F60HE%2F60HE_Prebuilt_Angle_View.webp&w=3840",
+      "source": "https://wooting.io/wooting-60he"
+    },
+    {
+      "id": 106,
+      "name": "Logitech G515 LIGHTSPEED TKL (White)",
+      "category": "Keyboards",
+      "price": 139.99,
+      "description": "Low-profile mechanical \u00b7 Wireless TKL",
+      "details": "A tenkeyless mechanical gaming keyboard with low-profile keys, RGB lighting and LIGHTSPEED wireless connectivity.",
+      "image": "https://resource.logitechg.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g515-lightspeed-tkl/gallery/g515-keyboard-white-gallery-1-us.png",
+      "source": "https://www-gaming.logitech.com/en-us/shop/p/g515-tkl-wireless-keyboard"
+    },
+    {
+      "id": 107,
+      "name": "Logitech G PRO X SUPERLIGHT 2 (White)",
+      "category": "Mice",
+      "price": 159.99,
+      "description": "60g \u00b7 LIGHTSPEED wireless \u00b7 HERO 2",
+      "details": "A lightweight esports mouse with a HERO 2 optical sensor and LIGHTFORCE hybrid switches.",
+      "image": "/product-images/logitech-gpro-x-superlight-2-white.png",
+      "source": "https://www-gaming.logitech.com/en-us/shop/p/pro-x2-superlight-wireless-mouse"
+    },
+    {
+      "id": 108,
+      "name": "Razer DeathAdder V3 Pro (Black)",
+      "category": "Mice",
+      "price": 149.99,
+      "description": "Ergonomic wireless mouse \u00b7 Focus Pro 30K",
+      "details": "A lightweight right-handed esports mouse with optical switches and HyperSpeed wireless connectivity.",
+      "image": "https://assets2.razerzone.com/images/pnx.assets/0b563e8fa9265024d0ea3d4da61530f6/razer-deathadder-v3-pro-black-500x500-2.webp",
+      "source": "https://www.razer.com/gaming-mice/razer-deathadder-v3-pro"
+    },
+    {
+      "id": 109,
+      "name": "Logitech G PRO X 2 LIGHTSPEED (Black)",
+      "category": "Headsets",
+      "price": 229.99,
+      "description": "Wireless headset \u00b7 50mm graphene drivers",
+      "details": "A gaming headset with LIGHTSPEED wireless, Bluetooth and a detachable microphone.",
+      "image": "https://resource.logitechg.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-2-lightspeed/gallery/gallery-1-pro-x-2-lightspeed-gaming-headset-black.png",
+      "source": "https://www-gaming.logitech.com/en-us/shop/p/pro-x-2-wireless-headset"
+    },
+    {
+      "id": 110,
+      "name": "Secretlab TITAN Evo Gaming Chair",
+      "category": "Gaming Chairs",
+      "price": 549.99,
+      "description": "Adjustable lumbar support \u00b7 Reclining backrest",
+      "details": "An ergonomic gaming chair with adjustable lumbar support and armrests.",
+      "image": "/product-images/secretlab-titan-evo-chair.png",
+      "source": "https://secretlab.co/products/titan-evo-2022-series"
+    },
+    {
+      "id": 111,
+      "name": "Logitech G640 Large Cloth Mouse Pad",
+      "category": "Mousepads",
+      "price": 29.99,
+      "description": "460 \u00d7 400mm \u00b7 Cloth surface",
+      "details": "A large cloth mouse pad with moderate surface friction and a rubber base for stable placement.",
+      "image": "https://resource.logitechg.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g640/g640-gallery-1-new.png",
+      "source": "https://www-gaming.logitech.com/en-us/shop/p/g640-cloth-gaming-mouse-pad"
+    },
+    {
+      "id": 112,
+      "name": "Logitech G Yeti GX USB Microphone (White)",
+      "category": "Accessories",
+      "price": 169.99,
+      "description": "Dynamic USB microphone \u00b7 LIGHTSYNC RGB",
+      "details": "A dynamic microphone for streaming and voice chat with a desktop stand, USB connectivity and RGB lighting.",
+      "image": "https://resource.logitechg.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/plp-microphones/pdp-yeti-gx-gaming-microphone/2025/gallery/yeti-gx-front-angle-white-gallery-1.png",
+      "source": "https://www-gaming.logitech.com/en-us/shop/p/yeti-gx-gaming-microphone"
+    }
+  ],
+  "wishlist": [
+    {
+      "id": 9001,
+      "userEmail": "alex.rivera@example.com",
+      "productId": 102
+    },
+    {
+      "id": 9002,
+      "userEmail": "alex.rivera@example.com",
+      "productId": 104
+    },
+    {
+      "id": 9003,
+      "userEmail": "alex.rivera@example.com",
+      "productId": 105
+    },
+    {
+      "id": 9004,
+      "userEmail": "alex.rivera@example.com",
+      "productId": 107
+    },
+    {
+      "id": 9005,
+      "userEmail": "alex.rivera@example.com",
+      "productId": 111
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "date": "2026-11-25",
+      "items": [
+        {
+          "id": 107,
+          "name": "Logitech G PRO X SUPERLIGHT 2 (White)",
+          "category": "Mice",
+          "price": 159.99,
+          "description": "60g \u00b7 LIGHTSPEED wireless \u00b7 HERO 2",
+          "details": "A lightweight esports mouse with a HERO 2 optical sensor and LIGHTFORCE hybrid switches.",
+          "image": "/product-images/logitech-gpro-x-superlight-2-white.png",
+          "source": "https://www-gaming.logitech.com/en-us/shop/p/pro-x2-superlight-wireless-mouse",
+          "quantity": 1
+        }
+      ],
+      "subtotal": 159.99,
+      "shipping": 0,
+      "total": 159.99,
+      "name": "Alex Rivera",
+      "address": "742 Evergreen Terrace, Seattle, WA",
+      "payment": "Pay on delivery",
+      "status": "Delivered"
+    }
+  ],
+  "messages": []
+}
