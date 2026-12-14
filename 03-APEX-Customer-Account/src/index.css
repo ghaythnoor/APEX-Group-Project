@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background: #f8f9ff;
+  color: #0b1c30;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+@layer components {
+  .container-page {
+    @apply max-w-7xl mx-auto px-4 sm:px-6;
+  }
+
+  .card {
+    @apply bg-surface-container-lowest rounded-2xl shadow-card border border-surface-container-high;
+  }
+
+  .primary-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-primary-container px-4 py-2.5 text-sm font-semibold text-on-primary transition hover:bg-primary;
+  }
+
+  .secondary-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-surface-container px-4 py-2.5 text-sm font-semibold text-on-surface transition hover:bg-surface-container-high;
+  }
+
+  .danger-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-red-100 px-4 py-2.5 text-sm font-semibold text-red-700 transition hover:bg-red-200;
+  }
+
+  .input-base {
+    @apply w-full rounded-xl border border-surface-container-high bg-surface-container-low px-4 py-3 text-sm text-on-surface outline-none transition focus:border-primary-container focus:bg-surface-container-lowest;
+  }
+}
+
+
+
+
+
+body { margin: 0; font-family: Inter, Arial, sans-serif; background: #f8f9ff; color: #0b1c30; }
+button:focus-visible, a:focus-visible { outline: 2px solid #9f1239; outline-offset: 3px; }
+.material-symbols-outlined { font-size: 20px; line-height: 1; vertical-align: middle; }
+
+.primary-button {
+  @apply w-full bg-primary-container hover:bg-primary text-white font-semibold rounded-lg px-5 py-3 disabled:opacity-50;
+}
+
+.panel { @apply bg-white rounded-xl shadow-sm p-5 sm:p-6; }
+.page-title { @apply text-3xl sm:text-4xl font-bold tracking-tight; }
+.eyebrow { @apply text-primary text-xs font-bold tracking-widest mb-2; }
+.secondary-button { @apply border border-primary text-primary font-semibold rounded-lg px-4 py-2 text-sm hover:bg-surface-container-low; }
+.nav-active { @apply bg-primary text-white rounded-md px-3 py-2; }
+.nav-link { @apply rounded-md px-3 py-2 hover:bg-surface-container-low; }
+.product-image { @apply flex items-center justify-center bg-surface-container-low rounded-lg w-24 h-24 shrink-0 text-secondary; }
+.product-image .material-symbols-outlined { font-size: 44px; }
+.small-product { @apply w-12 h-12; }
+.small-product .material-symbols-outlined { font-size: 25px; }
+.quantity-button { @apply px-3 py-2 bg-surface-container-low disabled:opacity-40; }
+.payment-option { @apply flex items-center gap-3 rounded-lg border border-outline-variant p-4 text-sm; }
+.payment-option input { @apply accent-primary; }
+
+
+
+
+
+body { margin: 0; font-family: Inter, sans-serif; background: #f8f9ff; color: #0b1c30; }
+.material-symbols-outlined { font-family: 'Material Symbols Outlined'; font-weight: normal; font-style: normal; line-height: 1; display: inline-block; white-space: nowrap; font-feature-settings: 'liga'; -webkit-font-smoothing: antialiased; }
+button:disabled { opacity: 0.55; cursor: not-allowed; }
+
+
+/* Keep controls and content within narrow screens. */
+img, input, select, textarea { max-width: 100%; }
+@media (max-width: 640px) {
+  .grid > *, .flex > * { min-width: 0; }
+  h1, h2, h3, p, a { overflow-wrap: anywhere; }
+}
